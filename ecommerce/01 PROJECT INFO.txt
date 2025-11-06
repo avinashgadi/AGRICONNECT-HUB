@@ -1,0 +1,8 @@
+**Instructions**
+** This Project is created by Avinash and Asef **
+- Install the Requirements: pip install -r requirements.txt
+- Then, make database migrations: python manage.py makemigrations
+- python manage.py migrate
+- And finally, run the application: python manage.py runserver
+- DATABASE POSTGRESQL railway.app
+For Admin Account, please create one with superuser!
